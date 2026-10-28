@@ -1073,6 +1073,8 @@ Get a specific order using the orderId
 Get a specific shipment using the shipmentId of order
 - **Method**: GET
 - **Path**: - /v1/shipment/{shippingId}
+
+If shipmentDetail.courierName == Shipsi, then use shipmentDetail.carrierName for actual courier vendor & shipmentDetail.trackingId for actual tracking-id
   
 #### Response
 ```json
@@ -1255,7 +1257,9 @@ Get a specific shipment using the shipmentId of order
       "courierName": "FedEx",
       "shippingMode": "PARCEL 120* 10",
       "shippingModeType": "PARCEL",
-      "isShippingModeEditable": false
+      "isShippingModeEditable": false,
+      "carrierName": "ups",
+      "trackingId": "879123716063"
     },
     "additionalAttributes": [
       {
