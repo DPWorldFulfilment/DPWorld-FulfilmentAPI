@@ -192,6 +192,7 @@ In orders, there are two possible shipment types that can be used:
       "currencyAmount": "0"
     }
   ],
+  "platformReference": "SHOPIFY-123"
   "paymentDetails": {
     "paymentType": "PRE_PAID",
     "status": "UNSPECIFIED_PAYMENT_STATUS",
