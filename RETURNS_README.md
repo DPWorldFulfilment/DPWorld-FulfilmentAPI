@@ -118,7 +118,7 @@ Create a return order
     "fulfillmentCenter": "WAREHOUSE_UK",
     "pickupDate": "2026-06-18",
     "courierName": "DHL",
-    "trackingNumber": "ABCD1234""
+    "trackingNumber": "ABCD1234"
   },
   "consigneeOrderId": null,
   "fulfillmentLines": {
